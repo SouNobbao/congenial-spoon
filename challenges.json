@@ -10447,5 +10447,549 @@
     "KntState": {
       "NewlyCompleted": false
     }
+  },
+  {
+    "Definition": {
+      "Id": "3b62cef0-e9d6-4600-8266-261d980706d7",
+      "Name": "MAGNOLIA_JEWELBEETLE_POOLPARTY_NAME",
+      "Description": "MAGNOLIA_JEWELBEETLE_POOLPARTY_DESC"
+    },
+    "State": {
+      "Id": "3b62cef0-e9d6-4600-8266-261d980706d7",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "3b62cef0-e9d6-4600-8266-261d980706d7",
+      "Tags": [
+        "magnolia_jewelbeetle",
+        "easy_xp_intel"
+      ],
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_pool_party.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_pool_party.png",
+      "Rewards": {
+        "Xp": 500,
+        "Intel": 1000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "682785cb-ac79-4bbc-a90f-8e55c0b2b433",
+      "Name": "MAGNOLIA_JEWELBEETLE_EXPEDIENTEXTRACTION_NAME",
+      "Description": "MAGNOLIA_JEWELBEETLE_EXPEDIENTEXTRACTION_DESC"
+    },
+    "State": {
+      "Id": "682785cb-ac79-4bbc-a90f-8e55c0b2b433",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "682785cb-ac79-4bbc-a90f-8e55c0b2b433",
+      "Tags": [
+        "magnolia_jewelbeetle",
+        "medium_xp_intel"
+      ],
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_expedient_extraction.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_expedient_extraction.png",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "0d6b1edc-ab1c-4f24-aedb-e6413b429517",
+      "Name": "IVY_ALDERFLY_TIER1_COMPLETION_NAME",
+      "Description": "IVY_ALDERFLY_TIER1_COMPLETION_DESC"
+    },
+    "State": {
+      "Id": "0d6b1edc-ab1c-4f24-aedb-e6413b429517",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "0d6b1edc-ab1c-4f24-aedb-e6413b429517",
+      "Tags": [
+        "ivy_alderfly",
+        "easy_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 500,
+        "Intel": 1000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "cac2f354-835d-4d7f-aa7a-f0910209d6d6",
+      "Name": "ORCHID_SPRINGTAIL_TIER2_COMPLETION_NAME",
+      "Description": "ORCHID_SPRINGTAIL_TIER2_COMPLETION_DESC"
+    },
+    "State": {
+      "Id": "cac2f354-835d-4d7f-aa7a-f0910209d6d6",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "cac2f354-835d-4d7f-aa7a-f0910209d6d6",
+      "Tags": [
+        "ivy_alderfly",
+        "medium_xp_intel"
+      ],
+      "Image": "images/tacticalsims/escalations/orchid/s_orchid_springtail_challenge_tier02.jpg",
+      "HighResImage": "images/tacticalsims/escalations/orchid/orchid_springtail_challenge_tier02.jpg",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "cd7fcc21-2be6-4371-a301-a9f4dcccd919",
+      "Name": "IVY_ALDERFLY_TIER3_COMPLETION_NAME",
+      "Description": "IVY_ALDERFLY_TIER3_COMPLETION_DESC"
+    },
+    "State": {
+      "Id": "cd7fcc21-2be6-4371-a301-a9f4dcccd919",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "cd7fcc21-2be6-4371-a301-a9f4dcccd919",
+      "Tags": [
+        "ivy_alderfly",
+        "medium_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "2cfa6044-fd03-4202-baef-e6f6f2f70ee5",
+      "Name": "IVY_ALDERFLY_COMPLETION_NAME",
+      "Description": "IVY_ALDERFLY_COMPLETION_DESC"
+    },
+    "State": {
+      "Id": "2cfa6044-fd03-4202-baef-e6f6f2f70ee5",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 3
+    },
+    "KntDefinition": {
+      "Id": "2cfa6044-fd03-4202-baef-e6f6f2f70ee5",
+      "Tags": [
+        "ivy_alderfly",
+        "hard_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 1000,
+        "Intel": 2000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "fe1a859f-e3b7-4381-8d9a-cebe7c7358e6",
+      "Name": "IVY_ALDERFLY_STAYPUT_NAME",
+      "Description": "IVY_ALDERFLY_STAYPUT_DESC"
+    },
+    "State": {
+      "Id": "fe1a859f-e3b7-4381-8d9a-cebe7c7358e6",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "fe1a859f-e3b7-4381-8d9a-cebe7c7358e6",
+      "Tags": [
+        "ivy_alderfly",
+        "hard_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 1000,
+        "Intel": 2000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "41a92d5d-c099-4bbf-96da-0a9f4ee71ebd",
+      "Name": "IVY_ALDERFLY_LIGHTSOUT_NAME",
+      "Description": "IVY_ALDERFLY_LIGHTSOUT_DESC"
+    },
+    "State": {
+      "Id": "41a92d5d-c099-4bbf-96da-0a9f4ee71ebd",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "41a92d5d-c099-4bbf-96da-0a9f4ee71ebd",
+      "Tags": [
+        "ivy_alderfly",
+        "easy_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 500,
+        "Intel": 1000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "4fb4f577-d8b4-4afe-aded-5fff37fc9ef4",
+      "Name": "IVY_ALDERFLY_SNIPETHIS_NAME",
+      "Description": "IVY_ALDERFLY_SNIPETHIS_DESC"
+    },
+    "State": {
+      "Id": "4fb4f577-d8b4-4afe-aded-5fff37fc9ef4",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "4fb4f577-d8b4-4afe-aded-5fff37fc9ef4",
+      "Tags": [
+        "ivy_alderfly",
+        "medium_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "bdc613a0-36f0-4427-9bc9-1617968c3a9d",
+      "Name": "IVY_ALDERFLY_MASTERY_NAME",
+      "Description": "IVY_ALDERFLY_MASTERY_DESC"
+    },
+    "State": {
+      "Id": "bdc613a0-36f0-4427-9bc9-1617968c3a9d",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 6
+    },
+    "KntDefinition": {
+      "Id": "bdc613a0-36f0-4427-9bc9-1617968c3a9d",
+      "Tags": [
+        "ivy_alderfly",
+        "hard_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 1000,
+        "Intel": 2000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "1a213efd-93c3-4c72-ae00-cd8d69fc4435",
+      "Name": "IVY_ALDERFLY_THROWDOWN_NAME",
+      "Description": "IVY_ALDERFLY_THROWDOWN_DESC"
+    },
+    "State": {
+      "Id": "1a213efd-93c3-4c72-ae00-cd8d69fc4435",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "1a213efd-93c3-4c72-ae00-cd8d69fc4435",
+      "Tags": [
+        "ivy_alderfly",
+        "medium_xp_intel"
+      ],
+      "Image": "",
+      "HighResImage": "",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "5fc7d2e4-f442-4ea7-81e6-9d75313bbbcb",
+      "Name": "ROSE_TIGERBEETLE_COMPLETION_NAME",
+      "Description": "ROSE_TIGERBEETLE_COMPLETION_DESC"
+    },
+    "State": {
+      "Id": "5fc7d2e4-f442-4ea7-81e6-9d75313bbbcb",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "5fc7d2e4-f442-4ea7-81e6-9d75313bbbcb",
+      "Tags": [
+        "rose_tigerbeetle",
+        "hard_xp_intel"
+      ],
+      "Image": "images/tacticalsims/activities/rose_tigerbeetle/challenges/s_rose_tigerbeetle_challenge_valhalla_protocol.jpg",
+      "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/challenges/rose_tigerbeetle_challenge_valhalla_protocol.jpg",
+      "Rewards": {
+        "Xp": 1000,
+        "Intel": 2000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "8c0034ef-038f-446c-85ed-56df9b66f980",
+      "Name": "ROSE_TIGERBEETLE_SPEED_NAME",
+      "Description": "ROSE_TIGERBEETLE_SPEED_DESC"
+    },
+    "State": {
+      "Id": "8c0034ef-038f-446c-85ed-56df9b66f980",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "8c0034ef-038f-446c-85ed-56df9b66f980",
+      "Tags": [
+        "rose_tigerbeetle",
+        "hard_xp_intel"
+      ],
+      "Image": "images/tacticalsims/activities/rose_tigerbeetle/challenges/s_rose_tigerbeetle_challenge_valhalla_speed.jpg",
+      "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/challenges/rose_tigerbeetle_challenge_speed.jpg",
+      "Rewards": {
+        "Xp": 1000,
+        "Intel": 2000,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "fc479328-3f28-4337-b682-558b6b2af7c6",
+      "Name": "ROSE_TIGERBEETLE_PRECISION_NAME",
+      "Description": "ROSE_TIGERBEETLE_PRECISION_DESC"
+    },
+    "State": {
+      "Id": "fc479328-3f28-4337-b682-558b6b2af7c6",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "fc479328-3f28-4337-b682-558b6b2af7c6",
+      "Tags": [
+        "rose_tigerbeetle",
+        "medium_xp_intel"
+      ],
+      "Image": "images/tacticalsims/activities/rose_tigerbeetle/challenges/s_rose_tigerbeetle_challenge_valhalla_precision.jpg",
+      "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/challenges/rose_tigerbeetle_challenge_precision.jpg",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "be1eba45-a8bf-4972-b8f8-07765219794c",
+      "Name": "ROSE_TIGERBEETLE_MANEUVERABILITY_NAME",
+      "Description": "ROSE_TIGERBEETLE_MANEUVERABILITY_DESC"
+    },
+    "State": {
+      "Id": "be1eba45-a8bf-4972-b8f8-07765219794c",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "be1eba45-a8bf-4972-b8f8-07765219794c",
+      "Tags": [
+        "rose_tigerbeetle",
+        "medium_xp_intel"
+      ],
+      "Image": "images/tacticalsims/activities/rose_tigerbeetle/challenges/s_rose_tigerbeetle_challenge_valhalla_scratch_free.jpg",
+      "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/challenges/rose_tigerbeetle_challenge_scratch_free.jpg",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "bdae3cbb-75a4-40d0-bd5d-abe7c59a31d7",
+      "Name": "ROSE_TIGERBEETLE_FLAIR_NAME",
+      "Description": "ROSE_TIGERBEETLE_FLAIR_DESC"
+    },
+    "State": {
+      "Id": "bdae3cbb-75a4-40d0-bd5d-abe7c59a31d7",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "bdae3cbb-75a4-40d0-bd5d-abe7c59a31d7",
+      "Tags": [
+        "rose_tigerbeetle",
+        "medium_xp_intel"
+      ],
+      "Image": "images/tacticalsims/activities/rose_tigerbeetle/challenges/s_rose_tigerbeetle_challenge_valhalla_flair.jpg",
+      "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/challenges/rose_tigerbeetle_challenge_flair.jpg",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
+  },
+  {
+    "Definition": {
+      "Id": "74665582-427b-4fc9-8e9a-3b679ac1a738",
+      "Name": "ROSE_TIGERBEETLE_FLIGHT_NAME",
+      "Description": "ROSE_TIGERBEETLE_FLIGHT_DESC"
+    },
+    "State": {
+      "Id": "74665582-427b-4fc9-8e9a-3b679ac1a738",
+      "CompletionState": 1,
+      "ProgressCurrent": 0,
+      "ProgressMax": 1
+    },
+    "KntDefinition": {
+      "Id": "74665582-427b-4fc9-8e9a-3b679ac1a738",
+      "Tags": [
+        "rose_tigerbeetle",
+        "medium_xp_intel"
+      ],
+      "Image": "images/tacticalsims/activities/rose_tigerbeetle/challenges/s_rose_tigerbeetle_challenge_valhalla_flight.jpg",
+      "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/challenges/rose_tigerbeetle_challenge_flight.jpg",
+      "Rewards": {
+        "Xp": 750,
+        "Intel": 1400,
+        "Unlockables": []
+      },
+      "IsSpoiler": false,
+      "SpoilerRequiredCheckpoint": ""
+    },
+    "KntState": {
+      "NewlyCompleted": false
+    }
   }
 ]

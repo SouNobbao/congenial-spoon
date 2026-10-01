@@ -2628,5 +2628,141 @@
     "Unlocks": [],
     "Type": "weapon",
     "Category": "smg"
+  },
+  {
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_NAME",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_DESC",
+    "Image": "images/TacticalSims/unlockables/outfit_cocacola_first_class.png",
+    "Comment": "",
+    "HighResImage": "",
+    "FeaturedImage": "",
+    "IsFeatured": false,
+    "IsNew": false,
+    "RequiredCheckpoint": "",
+    "IntelShop": true,
+    "UnlockableState": {
+      "Id": "61dfc815-f4d2-471b-a682-b930de58c53e",
+      "State": 0
+    },
+    "RequiredLevel": 15,
+    "LevelOk": false,
+    "PriceCurrency": "Intel",
+    "PriceValue": 0,
+    "PriceOk": true,
+    "GrantedItems": [],
+    "CanBuy": false,
+    "Unlocks": [
+      "8a9e3c6c-456d-43d7-bbf1-474518d67daf"
+    ],
+    "Type": "outfit",
+    "Category": "formal"
+  },
+  {
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_NAME",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_DESC",
+    "Image": "images/TacticalSims/unlockables/outfit_cocacola_leasure_beam.png",
+    "Comment": "",
+    "HighResImage": "",
+    "FeaturedImage": "",
+    "IsFeatured": false,
+    "IsNew": false,
+    "RequiredCheckpoint": "",
+    "IntelShop": true,
+    "UnlockableState": {
+      "Id": "c5f888a2-705d-4ba2-9071-0fd8d0173d35",
+      "State": 0
+    },
+    "RequiredLevel": 15,
+    "LevelOk": false,
+    "PriceCurrency": "Intel",
+    "PriceValue": 0,
+    "PriceOk": true,
+    "GrantedItems": [],
+    "CanBuy": false,
+    "Unlocks": [
+      "36784930-a717-400b-ba2a-8490dce1c6e3"
+    ],
+    "Type": "outfit",
+    "Category": "casual"
+  },
+  {
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_NAME",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_DESC",
+    "Image": "images/TacticalSims/unlockables/outfit_cocacola_observant_spy.png",
+    "Comment": "",
+    "HighResImage": "",
+    "FeaturedImage": "",
+    "IsFeatured": false,
+    "IsNew": false,
+    "RequiredCheckpoint": "",
+    "IntelShop": true,
+    "UnlockableState": {
+      "Id": "3e89bca3-5600-450b-ae95-91d4bd9cf478",
+      "State": 0
+    },
+    "RequiredLevel": 19,
+    "LevelOk": false,
+    "PriceCurrency": "Intel",
+    "PriceValue": 0,
+    "PriceOk": true,
+    "GrantedItems": [],
+    "CanBuy": false,
+    "Unlocks": [
+      "a095d54d-4c25-407d-af74-62d7c70438c7"
+    ],
+    "Type": "outfit",
+    "Category": "formal"
+  },
+  {
+    "Title": "UI_UNLOCKABLE_WEAPON_INTEL_SHOP_RIFLE_SQUIRE_NAME",
+    "Description": "UI_UNLOCKABLE_WEAPON_INTEL_SHOP_RIFLE_SQUIRE_DESC",
+    "Image": "images/TacticalSims/weapons/pngs/rifle-squire-large.png",
+    "Comment": "",
+    "HighResImage": "",
+    "FeaturedImage": "",
+    "IsFeatured": false,
+    "IsNew": false,
+    "RequiredCheckpoint": "",
+    "IntelShop": true,
+    "UnlockableState": {
+      "Id": "59e93723-2543-44e6-9290-e196e1ec45ec",
+      "State": 0
+    },
+    "RequiredLevel": 18,
+    "LevelOk": false,
+    "PriceCurrency": "Intel",
+    "PriceValue": 4000,
+    "PriceOk": true,
+    "GrantedItems": [],
+    "CanBuy": false,
+    "Unlocks": [],
+    "Type": "weapon",
+    "Category": "rifle"
+  },
+  {
+    "Title": "UI_UNLOCKABLE_WEAPON_INTEL_SHOP_SHOTGUN_SEMI_NAME",
+    "Description": "UI_UNLOCKABLE_WEAPON_INTEL_SHOP_SHOTGUN_SEMI_DESC",
+    "Image": "images/TacticalSims/weapons/pngs/shotgun-Storm_12_Gauge-large.png",
+    "Comment": "",
+    "HighResImage": "",
+    "FeaturedImage": "",
+    "IsFeatured": false,
+    "IsNew": false,
+    "RequiredCheckpoint": "",
+    "IntelShop": true,
+    "UnlockableState": {
+      "Id": "28c84553-8bc4-4b53-87aa-4a59692c927b",
+      "State": 0
+    },
+    "RequiredLevel": 18,
+    "LevelOk": false,
+    "PriceCurrency": "Intel",
+    "PriceValue": 6000,
+    "PriceOk": true,
+    "GrantedItems": [],
+    "CanBuy": false,
+    "Unlocks": [],
+    "Type": "weapon",
+    "Category": "shotgun"
   }
 ]
