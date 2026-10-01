@@ -54,7 +54,8 @@
       "Name": "KNT_Operations",
       "Missions": [
         "11ba6d05-0a5c-42a8-a53b-766e845d2404",
-        "bab91fc6-6ce2-42eb-ba38-7d938da6179c"
+        "bab91fc6-6ce2-42eb-ba38-7d938da6179c",
+        "253246f6-08b7-47f9-854e-615a5792089c"
       ]
     },
     {
@@ -76,6 +77,15 @@
         "271de166-0cc6-4baf-827a-2291a231c567",
         "3b70825e-301a-402d-b274-f66da5c81e04",
         "4f5dac0c-c17e-4fa6-8b4c-8374784e1397"
+      ]
+    },
+    {
+      "Name": "KNT_Activities",
+      "Missions": [
+        "e99327f2-f6fd-4abd-b235-7af4a16269ba",
+        "1f5e21dd-82d7-467e-b8c3-8fecfe92fd5a",
+        "d56a1474-fa2d-4dee-a28c-fb571c98d9fa",
+        "54f86136-80d7-46ed-b263-9176519daeae"
       ]
     }
   ],
@@ -2470,6 +2480,182 @@
           "cba19b9b-b422-481c-a116-a61c16ae4e97"
         ]
       }
+    },
+    {
+      "id": "253246f6-08b7-47f9-854e-615a5792089c",
+      "Gameplay": {
+        "Checkpoint": "TSIM_MAGNOLIA_JEWELBEETLE",
+        "Tags": [
+          "magnolia_jewelbeetle",
+          "online_global"
+        ],
+        "Type": 0,
+        "Rewards": {
+          "Xp": 0,
+          "Intel": 300,
+          "Unlockables": []
+        },
+        "RequirementTags": "",
+        "RequiredCheckpoint": "",
+        "Entitlements": []
+      },
+      "Ui": {
+        "Title": "Magnolia_JewelBeetle_Name",
+        "Image": "images/tacticalsims/operations/magnolia/magnolia_jewelbeetle_skyscraper.jpg",
+        "HighResImage": "images/tacticalsims/operations/magnolia/magnolia_jewelbeetle.jpg",
+        "Description": "Magnolia_JewelBeetle_Desc",
+        "Location": "Magnolia_JewelBeetle_Location",
+        "Goal": "",
+        "Objectives": [
+          "Magnolia_JewelBeetle_Goal"
+        ],
+        "Requirements": [],
+        "ShortDescription": ""
+      },
+      "Ugc": {
+        "Objectives": []
+      },
+      "Group": null
+    },
+    {
+      "id": "e99327f2-f6fd-4abd-b235-7af4a16269ba",
+      "Gameplay": {
+        "Checkpoint": "TSIM_ROSE_TIGERBEETLE",
+        "Tags": [
+          "rose_tigerbeetle"
+        ],
+        "Type": 0,
+        "Rewards": {
+          "Xp": 0,
+          "Intel": 100,
+          "Unlockables": []
+        },
+        "RequirementTags": "",
+        "RequiredCheckpoint": "",
+        "Entitlements": []
+      },
+      "Ui": {
+        "Title": "Rose_Tigerbeetle_Night_Name",
+        "Image": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_night_skyscraper.jpg",
+        "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_night.jpg",
+        "Description": "Rose_Tigerbeetle_Night_Desc",
+        "Location": "Rose_Tigerbeetle_Location_Name",
+        "Goal": "",
+        "Objectives": [
+          "Rose_Tigerbeetle_Goal_Name"
+        ],
+        "Requirements": [],
+        "ShortDescription": ""
+      },
+      "Ugc": {
+        "Objectives": []
+      },
+      "Group": null
+    },
+    {
+      "id": "1f5e21dd-82d7-467e-b8c3-8fecfe92fd5a",
+      "Gameplay": {
+        "Checkpoint": "TSIM_ROSE_TIGERBEETLE_REVERSED",
+        "Tags": [
+          "rose_tigerbeetle"
+        ],
+        "Type": 0,
+        "Rewards": {
+          "Xp": 0,
+          "Intel": 100,
+          "Unlockables": []
+        },
+        "RequirementTags": "",
+        "RequiredCheckpoint": "",
+        "Entitlements": []
+      },
+      "Ui": {
+        "Title": "Rose_Tigerbeetle_Day_Name",
+        "Image": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_day_skyscraper.jpg",
+        "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_day.jpg",
+        "Description": "Rose_Tigerbeetle_Day_Desc",
+        "Location": "Rose_Tigerbeetle_Location_Name",
+        "Goal": "",
+        "Objectives": [
+          "Rose_Tigerbeetle_Goal_Name"
+        ],
+        "Requirements": [],
+        "ShortDescription": ""
+      },
+      "Ugc": {
+        "Objectives": []
+      },
+      "Group": null
+    },
+    {
+      "id": "d56a1474-fa2d-4dee-a28c-fb571c98d9fa",
+      "Gameplay": {
+        "Checkpoint": "TSIM_ROSE_TIGERBEETLE_NIGHT_TIMETRIAL",
+        "Tags": [
+          "rose_tigerbeetle"
+        ],
+        "Type": 0,
+        "Rewards": {
+          "Xp": 0,
+          "Intel": 100,
+          "Unlockables": []
+        },
+        "RequirementTags": "",
+        "RequiredCheckpoint": "",
+        "Entitlements": []
+      },
+      "Ui": {
+        "Title": "Rose_Tigerbeetle_Night_TimeTrial_Name",
+        "Image": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_night_timetrial_skyscraper.jpg",
+        "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_night_timetrial.jpg",
+        "Description": "Rose_Tigerbeetle_Night_TimeTrial_Desc",
+        "Location": "Rose_Tigerbeetle_Location_Name",
+        "Goal": "",
+        "Objectives": [
+          "Rose_Tigerbeetle_Goal_TimeTrial"
+        ],
+        "Requirements": [],
+        "ShortDescription": ""
+      },
+      "Ugc": {
+        "Objectives": []
+      },
+      "Group": null
+    },
+    {
+      "id": "54f86136-80d7-46ed-b263-9176519daeae",
+      "Gameplay": {
+        "Checkpoint": "TSIM_ROSE_TIGERBEETLE_DAY_TIMETRIAL",
+        "Tags": [
+          "rose_tigerbeetle"
+        ],
+        "Type": 0,
+        "Rewards": {
+          "Xp": 0,
+          "Intel": 100,
+          "Unlockables": []
+        },
+        "RequirementTags": "",
+        "RequiredCheckpoint": "",
+        "Entitlements": []
+      },
+      "Ui": {
+        "Title": "Rose_Tigerbeetle_Day_TimeTrial_Name",
+        "Image": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_day_timetrial_skyscraper.jpg",
+        "HighResImage": "images/tacticalsims/activities/rose_tigerbeetle/rose_tigerbeetle_day_timetrial.jpg",
+        "Description": "Rose_Tigerbeetle_Day_TimeTrial_Desc",
+        "Location": "Rose_Tigerbeetle_Location_Name",
+        "Goal": "",
+        "Objectives": [
+          "Rose_Tigerbeetle_Goal_TimeTrial"
+        ],
+        "Requirements": [],
+        "ShortDescription": ""
+      },
+      "Ugc": {
+        "Objectives": []
+      },
+      "Group": null
     }
   ],
   "MissionProgressions": [],
