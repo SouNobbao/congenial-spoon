@@ -287,6 +287,12 @@
       "Id": "d2988eff-22ea-48d7-a76f-2704f5624102",
       "IsNew": false,
       "Type": ""
+    },
+    {
+      "Id": "225c1593-f7ba-4298-9ae9-afad098a73ef",
+      "Amount": 1,
+      "Type": "outfit",
+      "IsNew": false
     }
   ],
   "Wallet": {
