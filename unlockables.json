@@ -2790,5 +2790,31 @@
     "Unlocks": [],
     "Type": "outfit",
     "Category": "formal"
+  },
+  {
+    "Title": "UI_UNLOCKABLE_OUTFIT_ULC_GREY_STANDARD_NAME",
+    "Description": "UI_UNLOCKABLE_OUTFIT_ULC_GREY_STANDARD_DESC",
+    "Image": "images/TacticalSims/unlockables/outfit_ulc_grey_standard_new.png",
+    "Comment": "",
+    "HighResImage": "",
+    "FeaturedImage": "",
+    "IsFeatured": false,
+    "IsNew": false,
+    "RequiredCheckpoint": "",
+    "IntelShop": true,
+    "UnlockableState": {
+      "Id": "185a5338-433f-42b2-937b-c216d58ee76f",
+      "State": 0
+    },
+    "RequiredLevel": 15,
+    "LevelOk": false,
+    "PriceCurrency": "Intel",
+    "PriceValue": 6000,
+    "PriceOk": true,
+    "GrantedItems": [],
+    "CanBuy": false,
+    "Unlocks": [],
+    "Type": "outfit",
+    "Category": "formal"
   }
 ]
