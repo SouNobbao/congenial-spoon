@@ -7168,8 +7168,8 @@
         "peppercricket",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_tier01.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_tier01.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_tier01.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_tier01.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7200,8 +7200,8 @@
         "peppercricket",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_tier02.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_tier02.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_tier02.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_tier02.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7232,8 +7232,8 @@
         "peppercricket",
         "medium_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_tier03.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_tier03.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_tier03.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_tier03.jpg",
       "Rewards": {
         "Xp": 750,
         "Intel": 1400,
@@ -7296,8 +7296,8 @@
         "peppercricket",
         "hard_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_completeescalation.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_completeescalation.jpg",
       "Rewards": {
         "Xp": 1000,
         "Intel": 2000,
@@ -7392,8 +7392,8 @@
         "peppercricket",
         "medium_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_nogadgets.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_nogadgets.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_nogadgets.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_nogadgets.jpg",
       "Rewards": {
         "Xp": 750,
         "Intel": 1400,
@@ -7424,8 +7424,8 @@
         "peppercricket",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_disconnected.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_disconnected.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_disconnected.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_disconnected.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7456,8 +7456,8 @@
         "peppercricket",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_copythat.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_copythat.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_copythat.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_copythat.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7488,8 +7488,8 @@
         "peppercricket",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_firehazard.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_firehazard.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_cricket_challenge_firehazard.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_cricket_challenge_firehazard.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7520,8 +7520,8 @@
         "pepper_pillbug",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_tier01.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_tier01.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_tier01.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_tier01.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7552,8 +7552,8 @@
         "pepper_pillbug",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_tier02.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_tier02.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_tier02.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_tier02.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7584,8 +7584,8 @@
         "pepper_pillbug",
         "medium_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_tier03.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_tier03.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_tier03.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_tier03.jpg",
       "Rewards": {
         "Xp": 750,
         "Intel": 1400,
@@ -7648,8 +7648,8 @@
         "pepper_pillbug",
         "hard_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_completeescalation.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_completeescalation.jpg",
       "Rewards": {
         "Xp": 1000,
         "Intel": 2000,
@@ -7712,8 +7712,8 @@
         "pepper_pillbug",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_givemeabreak.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_givemeabreak.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_noseetv.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_noseetv.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -7744,8 +7744,8 @@
         "pepper_pillbug",
         "easy_xp_intel"
       ],
-      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_bringiton.jpg",
-      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_bringiton.jpg",
+      "Image": "images/tacticalsims/escalations/pepper/s_pepper_pillbug_challenge_neverspotted.jpg",
+      "HighResImage": "images/tacticalsims/escalations/pepper/pepper_pillbug_challenge_neverspotted.jpg",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -9312,8 +9312,8 @@
         "magnolia_jewelbeetle",
         "hard_xp_intel"
       ],
-      "Image": "",
-      "HighResImage": "",
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_unseen.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_unseen.png",
       "Rewards": {
         "Xp": 1000,
         "Intel": 2000,
@@ -9344,8 +9344,8 @@
         "magnolia_jewelbeetle",
         "hard_xp_intel"
       ],
-      "Image": "",
-      "HighResImage": "",
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_pacifist.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_pacifist.png",
       "Rewards": {
         "Xp": 1000,
         "Intel": 2000,
@@ -9376,8 +9376,8 @@
         "magnolia_jewelbeetle",
         "easy_xp_intel"
       ],
-      "Image": "",
-      "HighResImage": "",
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_green_fingers_v2.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_green_fingers_v2.png",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -9440,8 +9440,8 @@
         "magnolia_jewelbeetle",
         "medium_xp_intel"
       ],
-      "Image": "",
-      "HighResImage": "",
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_false_alarm.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_false_alarm.png",
       "Rewards": {
         "Xp": 750,
         "Intel": 1400,
@@ -9472,8 +9472,8 @@
         "magnolia_jewelbeetle",
         "easy_xp_intel"
       ],
-      "Image": "",
-      "HighResImage": "",
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_jungle_heist.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_jungle_heist.png",
       "Rewards": {
         "Xp": 500,
         "Intel": 1000,
@@ -9504,8 +9504,8 @@
         "magnolia_jewelbeetle",
         "hard_xp_intel"
       ],
-      "Image": "",
-      "HighResImage": "",
+      "Image": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_s_master_of_the_jungle.png",
+      "HighResImage": "images/tacticalsims/operations/magnolia/challenges/jewelbeetle_challenge_master_of_the_jungle.png",
       "Rewards": {
         "Xp": 1000,
         "Intel": 2000,

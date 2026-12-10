@@ -87,6 +87,13 @@
         "d56a1474-fa2d-4dee-a28c-fb571c98d9fa",
         "54f86136-80d7-46ed-b263-9176519daeae"
       ]
+    },
+    {
+      "Name": "KNT_Arenas",
+      "Missions": [
+        "97a9b5bb-d372-41a4-b854-bd6e0c4f7aa9"
+      ],
+      "MinimalOnlineVersion": null
     }
   ],
   "Missions": [

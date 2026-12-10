@@ -293,6 +293,24 @@
       "Amount": 1,
       "Type": "outfit",
       "IsNew": false
+    },
+    {
+      "Id": "0801d362-036a-48c5-ad07-cf63be609c3f",
+      "Amount": 1,
+      "Type": "gadget",
+      "IsNew": false
+    },
+    {
+      "Id": "7bd6d34e-31ff-49f3-888f-278846d0b718",
+      "Amount": 1,
+      "Type": "",
+      "IsNew": false
+    },
+    {
+      "Id": "870a985e-4a2b-49f1-9f8d-f3e3f75ef8da",
+      "Amount": 1,
+      "Type": "gadget_slot",
+      "IsNew": false
     }
   ],
   "Wallet": {
