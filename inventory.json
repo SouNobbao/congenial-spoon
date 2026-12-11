@@ -224,12 +224,6 @@
     },
     {
       "Amount": 1,
-      "Id": "c7d77370-3e30-4bca-a0b4-dd3a6340a55c",
-      "IsNew": false,
-      "Type": ""
-    },
-    {
-      "Amount": 1,
       "Id": "0839a680-7535-480a-8bca-edd7b2df95d5",
       "IsNew": false,
       "Type": ""
@@ -311,6 +305,18 @@
       "Amount": 1,
       "Type": "gadget_slot",
       "IsNew": false
+    },
+    {
+      "Amount": 1,
+      "Id": "fcf2c21c-4765-426f-9269-5042601ec8f4",
+      "IsNew": false,
+      "Type": ""
+    },
+    {
+      "Amount": 1,
+      "Id": "18fdc1a7-6dac-41b7-a076-376606931e72",
+      "IsNew": false,
+      "Type": ""
     }
   ],
   "Wallet": {

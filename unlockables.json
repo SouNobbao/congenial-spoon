@@ -2319,27 +2319,27 @@
   },
   {
     "CanBuy": false,
-    "Category": "tactical",
+    "Category": "casual",
     "Comment": "",
-    "Description": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FOREST_OPERATIVE_DESC",
     "FeaturedImage": "",
     "GrantedItems": [],
     "HighResImage": "",
     "Image": "images/TacticalSims/unlockables/outfit_cocacola_forest_operative.png",
-    "IntelShop": false,
+    "IntelShop": true,
     "IsFeatured": false,
     "IsNew": false,
-    "LevelOk": true,
+    "LevelOk": false,
     "PriceCurrency": "Intel",
     "PriceOk": true,
-    "PriceValue": 0,
+    "PriceValue": 4000,
     "RequiredCheckpoint": "",
-    "RequiredLevel": 0,
-    "Title": "Forest Operative",
+    "RequiredLevel": 13,
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FOREST_OPERATIVE_NAME",
     "Type": "outfit",
     "UnlockableState": {
       "Id": "c7d77370-3e30-4bca-a0b4-dd3a6340a55c",
-      "State": 1
+      "State": 0
     },
     "Unlocks": []
   },
@@ -2642,9 +2642,9 @@
     "IntelShop": true,
     "UnlockableState": {
       "Id": "61dfc815-f4d2-471b-a682-b930de58c53e",
-      "State": 0
+      "State": 1
     },
-    "RequiredLevel": 15,
+    "RequiredLevel": 0,
     "LevelOk": false,
     "PriceCurrency": "Intel",
     "PriceValue": 0,
@@ -2670,9 +2670,9 @@
     "IntelShop": true,
     "UnlockableState": {
       "Id": "c5f888a2-705d-4ba2-9071-0fd8d0173d35",
-      "State": 0
+      "State": 1
     },
-    "RequiredLevel": 15,
+    "RequiredLevel": 0,
     "LevelOk": false,
     "PriceCurrency": "Intel",
     "PriceValue": 0,
@@ -2698,9 +2698,9 @@
     "IntelShop": true,
     "UnlockableState": {
       "Id": "3e89bca3-5600-450b-ae95-91d4bd9cf478",
-      "State": 0
+      "State": 1
     },
-    "RequiredLevel": 19,
+    "RequiredLevel": 0,
     "LevelOk": false,
     "PriceCurrency": "Intel",
     "PriceValue": 0,
@@ -2909,5 +2909,83 @@
     "Unlocks": [],
     "Type": "outfit",
     "Category": "formal"
+  },
+  {
+    "CanBuy": false,
+    "Category": "casual",
+    "Comment": "",
+    "Description": "",
+    "FeaturedImage": "",
+    "GrantedItems": [],
+    "HighResImage": "",
+    "Image": "",
+    "IntelShop": false,
+    "IsFeatured": false,
+    "IsNew": false,
+    "LevelOk": true,
+    "PriceCurrency": "Intel",
+    "PriceOk": true,
+    "PriceValue": 0,
+    "RequiredCheckpoint": "",
+    "RequiredLevel": 0,
+    "Title": "Crewman's Outfit",
+    "Type": "outfit",
+    "UnlockableState": {
+      "Id": "fcf2c21c-4765-426f-9269-5042601ec8f4",
+      "State": 1
+    },
+    "Unlocks": []
+  },
+  {
+    "CanBuy": false,
+    "Category": "formal",
+    "Comment": "",
+    "Description": "",
+    "FeaturedImage": "",
+    "GrantedItems": [],
+    "HighResImage": "",
+    "Image": "",
+    "IntelShop": false,
+    "IsFeatured": false,
+    "IsNew": false,
+    "LevelOk": true,
+    "PriceCurrency": "Intel",
+    "PriceOk": true,
+    "PriceValue": 0,
+    "RequiredCheckpoint": "",
+    "RequiredLevel": 0,
+    "Title": "Fit for a King",
+    "Type": "outfit",
+    "UnlockableState": {
+      "Id": "18fdc1a7-6dac-41b7-a076-376606931e72",
+      "State": 1
+    },
+    "Unlocks": []
+  },
+  {
+    "CanBuy": false,
+    "Category": "formal",
+    "Comment": "",
+    "Description": "",
+    "FeaturedImage": "",
+    "GrantedItems": [],
+    "HighResImage": "",
+    "Image": "",
+    "IntelShop": true,
+    "IsFeatured": false,
+    "IsNew": false,
+    "LevelOk": false,
+    "PriceCurrency": "Intel",
+    "PriceOk": true,
+    "PriceValue": 20000,
+    "RequiredCheckpoint": "",
+    "RequiredLevel": 5,
+    "Title": "Crimson Soirée",
+    "Type": "outfit",
+    "UnlockableState": {
+      "Id": "c7836f4d-b26c-4685-9bf8-9449a4ad587b",
+      "State": 0
+    },
+    "Unlocks": []
   }
 ]
