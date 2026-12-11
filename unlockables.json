@@ -2961,31 +2961,5 @@
       "State": 1
     },
     "Unlocks": []
-  },
-  {
-    "CanBuy": false,
-    "Category": "formal",
-    "Comment": "",
-    "Description": "",
-    "FeaturedImage": "",
-    "GrantedItems": [],
-    "HighResImage": "",
-    "Image": "",
-    "IntelShop": true,
-    "IsFeatured": false,
-    "IsNew": false,
-    "LevelOk": false,
-    "PriceCurrency": "Intel",
-    "PriceOk": true,
-    "PriceValue": 20000,
-    "RequiredCheckpoint": "",
-    "RequiredLevel": 5,
-    "Title": "Crimson Soirée",
-    "Type": "outfit",
-    "UnlockableState": {
-      "Id": "c7836f4d-b26c-4685-9bf8-9449a4ad587b",
-      "State": 0
-    },
-    "Unlocks": []
   }
 ]
