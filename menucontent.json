@@ -2663,6 +2663,50 @@
         "Objectives": []
       },
       "Group": null
+    },
+    {
+      "id": "97a9b5bb-d372-41a4-b854-bd6e0c4f7aa9",
+      "Gameplay": {
+        "Checkpoint": "TSIM_Arenas_HUB",
+        "Tags": [
+          "tacsim_arenas",
+          "online_global"
+        ],
+        "Type": 4,
+        "Rewards": {
+          "Xp": 0,
+          "Intel": 2560,
+          "Unlockables": []
+        },
+        "RequirementTags": "",
+        "RequiredCheckpoint": "",
+        "Entitlements": [
+          "standard_edition"
+        ],
+        "HasCheckpointTimes": false
+      },
+      "Ui": {
+        "Title": "UI_MENU_ONLINE_ARENAS",
+        "Image": "images/tacticalsims/arenas/tacsim_arenas_menuimage.jpg",
+        "HighResImage": "images/tacticalsims/arenas/tacsim_arenas_menuimage.jpg",
+        "Description": "TSIM_Arenas_MissionSelect_ArenaDescription",
+        "Location": "TSIM_Arenas_MissionSelect_Locations",
+        "Goal": "",
+        "Objectives": [],
+        "Requirements": [],
+        "ShortDescription": "",
+        "ShowGameTime": false
+      },
+      "Ugc": {
+        "Objectives": []
+      },
+      "Group": null,
+      "MinimalOnlineVersion": {
+        "Major": 1,
+        "Minor": 2,
+        "Build": 10,
+        "Revision": 0
+      }
     }
   ],
   "MissionProgressions": [],
