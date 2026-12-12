@@ -2194,25 +2194,33 @@
     "CanBuy": false,
     "Category": "casual",
     "Comment": "",
-    "Description": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_DESC",
+    "EnginePackageNames": [
+      "COSTUME_LEISURE_BEAM"
+    ],
     "FeaturedImage": "",
     "GrantedItems": [],
     "HighResImage": "",
     "Image": "images/TacticalSims/unlockables/outfit_cocacola_leasure_beam.png",
     "IntelShop": false,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
-    "LevelOk": true,
+    "LevelOk": false,
+    "PlatformEntitlements": [
+      "4517910",
+      "4521830"
+    ],
     "PriceCurrency": "Intel",
     "PriceOk": true,
     "PriceValue": 0,
     "RequiredCheckpoint": "",
     "RequiredLevel": 0,
-    "Title": "Leisure Beam",
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_NAME",
     "Type": "outfit",
     "UnlockableState": {
       "Id": "36784930-a717-400b-ba2a-8490dce1c6e3",
-      "State": 1
+      "State": 0
     },
     "Unlocks": []
   },
@@ -2246,25 +2254,33 @@
     "CanBuy": false,
     "Category": "formal",
     "Comment": "",
-    "Description": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_DESC",
+    "EnginePackageNames": [
+      "COSTUME_FIRST_CLASS"
+    ],
     "FeaturedImage": "",
     "GrantedItems": [],
     "HighResImage": "",
     "Image": "images/TacticalSims/unlockables/outfit_cocacola_first_class.png",
     "IntelShop": false,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
-    "LevelOk": true,
+    "LevelOk": false,
+    "PlatformEntitlements": [
+      "4517880",
+      "4521800"
+    ],
     "PriceCurrency": "Intel",
     "PriceOk": true,
     "PriceValue": 0,
     "RequiredCheckpoint": "",
     "RequiredLevel": 0,
-    "Title": "First Class",
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_NAME",
     "Type": "outfit",
     "UnlockableState": {
       "Id": "8a9e3c6c-456d-43d7-bbf1-474518d67daf",
-      "State": 1
+      "State": 0
     },
     "Unlocks": []
   },
@@ -2272,25 +2288,33 @@
     "CanBuy": false,
     "Category": "formal",
     "Comment": "",
-    "Description": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_DESC",
+    "EnginePackageNames": [
+      "COSTUME_OBSERVANT_SPY"
+    ],
     "FeaturedImage": "",
     "GrantedItems": [],
     "HighResImage": "",
     "Image": "images/TacticalSims/unlockables/outfit_cocacola_observant_spy.png",
     "IntelShop": false,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
-    "LevelOk": true,
+    "LevelOk": false,
+    "PlatformEntitlements": [
+      "4517900",
+      "4521820"
+    ],
     "PriceCurrency": "Intel",
     "PriceOk": true,
     "PriceValue": 0,
     "RequiredCheckpoint": "",
     "RequiredLevel": 0,
-    "Title": "Observant Spy",
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_NAME",
     "Type": "outfit",
     "UnlockableState": {
       "Id": "a095d54d-4c25-407d-af74-62d7c70438c7",
-      "State": 1
+      "State": 0
     },
     "Unlocks": []
   },
@@ -2612,88 +2636,103 @@
     "Category": "smg"
   },
   {
-    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_NAME",
-    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_DESC",
-    "Image": "images/TacticalSims/unlockables/outfit_cocacola_first_class.png",
+    "CanBuy": false,
+    "Category": "formal",
     "Comment": "",
-    "HighResImage": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_DESC",
+    "EnginePackageNames": [
+      "STANDARD"
+    ],
     "FeaturedImage": "",
+    "GrantedItems": [],
+    "HighResImage": "",
+    "Image": "images/TacticalSims/unlockables/outfit_cocacola_first_class.png",
+    "IntelShop": true,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
+    "LevelOk": false,
+    "PlatformEntitlements": [],
+    "PriceCurrency": "Intel",
+    "PriceOk": true,
+    "PriceValue": 0,
     "RequiredCheckpoint": "",
-    "IntelShop": true,
+    "RequiredLevel": 15,
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_FIRST_CLASS_NAME",
+    "Type": "outfit",
     "UnlockableState": {
       "Id": "61dfc815-f4d2-471b-a682-b930de58c53e",
-      "State": 1
+      "State": 0
     },
-    "RequiredLevel": 0,
-    "LevelOk": false,
-    "PriceCurrency": "Intel",
-    "PriceValue": 0,
-    "PriceOk": true,
-    "GrantedItems": [],
-    "CanBuy": false,
     "Unlocks": [
       "8a9e3c6c-456d-43d7-bbf1-474518d67daf"
-    ],
-    "Type": "outfit",
-    "Category": "formal"
+    ]
   },
   {
-    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_NAME",
-    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_DESC",
-    "Image": "images/TacticalSims/unlockables/outfit_cocacola_leasure_beam.png",
+    "CanBuy": false,
+    "Category": "casual",
     "Comment": "",
-    "HighResImage": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_DESC",
+    "EnginePackageNames": [
+      "STANDARD"
+    ],
     "FeaturedImage": "",
+    "GrantedItems": [],
+    "HighResImage": "",
+    "Image": "images/TacticalSims/unlockables/outfit_cocacola_leasure_beam.png",
+    "IntelShop": true,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
+    "LevelOk": false,
+    "PlatformEntitlements": [],
+    "PriceCurrency": "Intel",
+    "PriceOk": true,
+    "PriceValue": 0,
     "RequiredCheckpoint": "",
-    "IntelShop": true,
+    "RequiredLevel": 15,
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_LEASURE_BEAM_NAME",
+    "Type": "outfit",
     "UnlockableState": {
       "Id": "c5f888a2-705d-4ba2-9071-0fd8d0173d35",
-      "State": 1
+      "State": 0
     },
-    "RequiredLevel": 0,
-    "LevelOk": false,
-    "PriceCurrency": "Intel",
-    "PriceValue": 0,
-    "PriceOk": true,
-    "GrantedItems": [],
-    "CanBuy": false,
     "Unlocks": [
       "36784930-a717-400b-ba2a-8490dce1c6e3"
-    ],
-    "Type": "outfit",
-    "Category": "casual"
+    ]
   },
   {
-    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_NAME",
-    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_DESC",
-    "Image": "images/TacticalSims/unlockables/outfit_cocacola_observant_spy.png",
+    "CanBuy": false,
+    "Category": "formal",
     "Comment": "",
-    "HighResImage": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_DESC",
+    "EnginePackageNames": [
+      "STANDARD"
+    ],
     "FeaturedImage": "",
+    "GrantedItems": [],
+    "HighResImage": "",
+    "Image": "images/TacticalSims/unlockables/outfit_cocacola_observant_spy.png",
+    "IntelShop": true,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
+    "LevelOk": false,
+    "PlatformEntitlements": [],
+    "PriceCurrency": "Intel",
+    "PriceOk": true,
+    "PriceValue": 0,
     "RequiredCheckpoint": "",
-    "IntelShop": true,
+    "RequiredLevel": 19,
+    "Title": "UI_UNLOCKABLE_OUTFIT_COCACOLA_OBSERVANT_SPY_NAME",
+    "Type": "outfit",
     "UnlockableState": {
       "Id": "3e89bca3-5600-450b-ae95-91d4bd9cf478",
-      "State": 1
+      "State": 0
     },
-    "RequiredLevel": 0,
-    "LevelOk": false,
-    "PriceCurrency": "Intel",
-    "PriceValue": 0,
-    "PriceOk": true,
-    "GrantedItems": [],
-    "CanBuy": false,
     "Unlocks": [
       "a095d54d-4c25-407d-af74-62d7c70438c7"
-    ],
-    "Type": "outfit",
-    "Category": "formal"
+    ]
   },
   {
     "Title": "UI_UNLOCKABLE_WEAPON_INTEL_SHOP_RIFLE_SQUIRE_NAME",
