@@ -1802,16 +1802,19 @@
     "Category": "tactical",
     "Comment": "",
     "Description": "UI_UNLOCKABLE_OUTFIT_INTEL_SHOP_TACSIM_OUTFIT_DESC",
+    "EnginePackageNames": [],
     "FeaturedImage": "",
     "GrantedItems": [],
     "HighResImage": "",
     "Image": "images/TacticalSims/unlockables/outfit_intel_shop_tacsim_outfit.png",
     "IntelShop": true,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
-    "LevelOk": true,
+    "LevelOk": false,
+    "PlatformEntitlements": [],
     "PriceCurrency": "Intel",
-    "PriceOk": true,
+    "PriceOk": false,
     "PriceValue": 1000,
     "RequiredCheckpoint": "",
     "RequiredLevel": 1,
@@ -1819,7 +1822,7 @@
     "Type": "outfit",
     "UnlockableState": {
       "Id": "cd751eec-5079-46e3-9d9c-fc4f6f7af057",
-      "State": 1
+      "State": 0
     },
     "Unlocks": []
   },
@@ -2371,27 +2374,32 @@
   },
   {
     "CanBuy": false,
-    "Category": "formal",
+    "Category": "casual",
     "Comment": "",
-    "Description": "",
+    "Description": "UI_UNLOCKABLE_OUTFIT_BURGERKING_DIAMOND_IN_THE_ROUGH_DESC",
+    "EnginePackageNames": [
+      "STANDARD"
+    ],
     "FeaturedImage": "",
     "GrantedItems": [],
     "HighResImage": "",
     "Image": "images/TacticalSims/unlockables/outfit_diamond_in_the_rough.png",
-    "IntelShop": false,
+    "IntelShop": true,
+    "IoiAccountEntitlements": [],
     "IsFeatured": false,
     "IsNew": false,
-    "LevelOk": true,
+    "LevelOk": false,
+    "PlatformEntitlements": [],
     "PriceCurrency": "Intel",
-    "PriceOk": true,
-    "PriceValue": 0,
+    "PriceOk": false,
+    "PriceValue": 3000,
     "RequiredCheckpoint": "",
-    "RequiredLevel": 0,
-    "Title": "Diamond in the Rough",
+    "RequiredLevel": 18,
+    "Title": "UI_UNLOCKABLE_OUTFIT_BURGERKING_DIAMOND_IN_THE_ROUGH_NAME",
     "Type": "outfit",
     "UnlockableState": {
       "Id": "f70d597f-c08f-495e-818a-1e7b2eef2a74",
-      "State": 1
+      "State": 0
     },
     "Unlocks": []
   },

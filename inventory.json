@@ -170,12 +170,6 @@
     },
     {
       "Amount": 1,
-      "Id": "cd751eec-5079-46e3-9d9c-fc4f6f7af057",
-      "IsNew": false,
-      "Type": ""
-    },
-    {
-      "Amount": 1,
       "Id": "ae3579db-7c37-4188-8ab3-a9343b4bb9db",
       "IsNew": false,
       "Type": ""
@@ -231,12 +225,6 @@
     {
       "Amount": 1,
       "Id": "ea14a3c7-8104-4074-a5b9-be4c70b83a06",
-      "IsNew": false,
-      "Type": ""
-    },
-    {
-      "Amount": 1,
-      "Id": "f70d597f-c08f-495e-818a-1e7b2eef2a74",
       "IsNew": false,
       "Type": ""
     },
